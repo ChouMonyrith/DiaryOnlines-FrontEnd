@@ -1,0 +1,8 @@
+{
+  "/page": "app/page.js",
+  "/diary/public/page": "app/diary/public/page.js",
+  "/register/page": "app/register/page.js",
+  "/diary/page": "app/diary/page.js",
+  "/post/[id]/page": "app/post/[id]/page.js",
+  "/login/page": "app/login/page.js"
+}
